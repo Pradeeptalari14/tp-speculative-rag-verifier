@@ -15,7 +15,7 @@ python3 speculative_rag_engine.py > /dev/null
 echo "✓ Speculative generation and verification cycle verified."
 
 echo "[3/4] Validating TypeScript Client syntax..."
-npx --yes tsc --noEmit rag_verifier_client.ts
+npx --yes -p typescript tsc --skipLibCheck --noEmit rag_verifier_client.ts
 echo "✓ TypeScript compilation clean."
 
 echo "[4/4] Validating Kubernetes Manifest..."
